@@ -935,6 +935,52 @@ button {
   stroke: none;
 }
 
+/* ==========================================
+   COUPLE EDITORIAL RESPONSIVE (MOBILE)
+========================================== */
+@media (max-width: 768px) {
+  .spread-photo-top {
+    margin-bottom: 1.5rem;
+  }
+
+  .spread-lower-row,
+  .spread-lower-row.spread-lower-reverse {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    align-items: start;
+    gap: 1rem;
+  }
+
+  .spread-photo-framed {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  .spread-side-info {
+    min-width: 0;
+    padding-top: 0.15rem;
+  }
+
+  .spread-top-label {
+    display: block;
+    margin-bottom: 0.45rem;
+    line-height: 1.4;
+  }
+
+  .spread-name {
+    font-size: clamp(1.35rem, 5.2vw, 1.85rem);
+    line-height: 1.12;
+    word-break: break-word;
+  }
+
+  .spread-parents {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    margin-top: 0.55rem;
+  }
+}
+
 /* ========================================
    STORY SECTION
 ======================================== */
