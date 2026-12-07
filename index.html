@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Wedding Invitation — Ega &amp; Linda</title>
+  <meta name="description" content="Dengan penuh sukacita, kami mengundang Anda untuk hadir dan berbagi bahagia di hari pernikahan I Komang Ega Adinata &amp; Luh Putu Linda Ariyanti — Sabtu, 12 Desember 2026.">
+
+  <!-- Icon Tab Browser & Apple Touch Icon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="Img/V.png">
+  <link rel="icon" type="image/jpeg" href="Img/1.jpg">
+  <link rel="apple-touch-icon" href="Img/1.jpg">
+
+  <!-- Open Graph / Preview Link WhatsApp, Facebook, Instagram, Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Wedding of Ega &amp; Linda">
+  <meta property="og:title" content="The Wedding of Ega &amp; Linda — 12 Desember 2026">
+  <meta property="og:description" content="Dengan penuh sukacita, kami mengundang Anda untuk hadir dan berbagi bahagia di hari istimewa kami. Bebalang, Bangli.">
+  <!-- Ganti URL domain di bawah dengan URL Vercel/hosting Anda saat sudah online -->
+  <meta property="og:url" content="https://ega-linda.vercel.app/">
+  <meta property="og:image" content="https://ega-linda.vercel.app/Img/1.jpg">
+  <meta property="og:image:secure_url" content="https://ega-linda.vercel.app/Img/cover.png">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="850">
+  <meta property="og:image:height" content="850">
+  <meta property="og:image:alt" content="Undangan Pernikahan Ega &amp; Linda">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Wedding of Ega &amp; Linda — 12 Desember 2026">
+  <meta name="twitter:description" content="Dengan penuh sukacita, kami mengundang Anda untuk hadir dan berbagi bahagia di hari istimewa kami.">
+  <meta name="twitter:image" content="https://ega-linda.vercel.app/Img/cover.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Opening loader -->
+  <div class="loader" id="loader" aria-label="Membuka undangan">
+    <div class="loader-inner">
+      <span class="loader-kicker">THE WEDDING OF</span>
+      <h1>Ega <i>&</i> Linda</h1>
+      <div class="loader-line"><span></span></div>
+      <p>PLEASE WAIT A MOMENT</p>
+    </div>
+  </div>
+
+
+<section class="opening-screen" id="openingScreen" aria-label="Pembuka Undangan">
+  <!-- Foto Latar Penuh -->
+  <div class="opening-background">
+    <img src="Img/1.jpg" alt="Ega dan Linda" />
+  </div>
+
+  <!-- Gradien Atas & Bawah -->
+  <div class="opening-overlay"></div>
+
+  <div class="opening-content">
+    <!-- Bagian Atas: Tanggal, Kategori, Judul, Kutipan, Lokasi -->
+    <header class="opening-header">
+      <div class="opening-top-bar">
+        <div class="opening-date-block">
+          <span class="opening-day">12</span>
+          <span class="opening-month-year">
+            <strong>December</strong>
+            <small>2026</small>
+          </span>
+        </div>
+        <div class="opening-kicker">
+          <span>Wedding</span>
+          <span>Invitation</span>
+        </div>
+      </div>
+
+      <p class="opening-hashtag">#egadanlinda</p>
+      <div class="opening-short-line"></div>
+
+      <h1 class="opening-title">
+        Ega &amp; Linda
+      </h1>
+
+      <div class="opening-subgrid">
+        <p class="opening-sublabel">
+          The Wedding<br />
+          Celebration
+        </p>
+        <blockquote class="opening-quote">
+          &ldquo;Dua langkah yang saling mencari, kini memilih berjalan seiringan dalam satu ikatan.&rdquo;
+        </blockquote>
+      </div>
+
+      <p class="opening-location">Bebalang, Bangli</p>
+    </header>
+
+    <!-- Bagian Tengah: Ruang Foto Terbuka -->
+    <div class="opening-spacer" aria-hidden="true"></div>
+
+    <!-- Bagian Bawah: Sapaan Tamu, Tombol Buka Undangan, & Penutup -->
+    <div class="opening-bottom">
+      <p class="opening-caption">
+        Dengan penuh sukacita, kami mengundang Anda<br />
+        untuk hadir dan berbagi bahagia di hari istimewa kami.
+      </p>
+
+      <button type="button" class="open-invitation-btn" id="openInvitationBtn">
+        <span>BUKA UNDANGAN</span>
+        <span class="open-arrow" aria-hidden="true">&#8599;</span>
+      </button>
+
+      <footer class="opening-footer">
+        <div class="opening-credit">
+          <span>Kepada Yth.</span>
+          <strong>Tamu Undangan</strong>
+        </div>
+        <div class="opening-platform">
+          <span>Digital</span>
+          <span>Edition</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+</section>
+
+
+  <main id="invitation" class="invitation" aria-hidden="true">
+<section class="intro section-wrap">
+  <div class="story-frame">
+
+    <!-- HEADER: JUDUL KIRI & 3 TITIK + TANGGAL KANAN -->
+    <div class="story-header">
+      <h1 class="story-main-title">
+        Two Souls<br>
+        One Story
+      </h1>
+
+      <div class="story-date-meta">
+        <div class="story-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEKS DUA KOLOM (DROP CAP KIRI & QUOTE KANAN) -->
+    <div class="story-lead-row">
+      <p class="story-dropcap">
+        <span class="dropcap-letter">T</span>wo hearts meeting by grace, turning simple days into a lifelong promise.
+      </p>
+      <p class="story-side-note">
+        and every moment shared becomes a chapter worth keeping forever.
+      </p>
+    </div>
+
+    <!-- FOTO UTAMA -->
+    <div class="intro-main-photo">
+      <img src="Img/2.jpg" alt="Wedding moment">
+    </div>
+
+    <!-- SUBTITLE SPACED -->
+    <p class="story-spaced-label">
+  A &nbsp; L O V E &nbsp; B E Y O N D &nbsp; T I M E
+</p>
+
+    <!-- FOOTER 3 KOLOM -->
+    <div class="story-frame-footer">
+      <div class="frame-col frame-left">
+        <span>made</span>
+        <span>with love &amp; grace</span>
+      </div>
+      <div class="frame-col frame-center">
+        <span>the wedding story</span>
+      </div>
+      <div class="frame-col frame-right">
+        <span>forever</span>
+        <span>starts here</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    
+<section class="quote-section section-wrap">
+  <div class="chapter-sheet">
+
+    <!-- BARIS ATAS: KIRI NOMOR & JUDUL, KANAN KREDIT & NARASI -->
+    <div class="chapter-top-grid">
+      <div class="chapter-left-col">
+        <h2 class="chapter-title">
+          How We<br>
+          Began.
+        </h2>
+        <p class="chapter-subcredit">
+          OUR LOVE STORY<br>
+          HIGH SCHOOL MEMORIES
+        </p>
+      </div>
+
+      <div class="chapter-right-col">
+        <p class="chapter-maker">
+          THE<br>
+          CHAPTER
+        </p>
+        <p class="chapter-copy">
+          Semuanya bermula di sebuah sekolah menengah kejuruan, ketika hari sekolah yang biasa menjadi awal dari kisah yang luar biasa. Ia adalah kakak kelas, sementara ia adalah adik kelas. Keduanya berada di jurusan Administrasi Perkantoran, berbagi sekolah yang sama, lorong yang sama, dan pada akhirnya, sebuah kisah yang tak pernah terbayangkan oleh keduanya.
+        </p>
+        <p class="chapter-copy">
+          Apa yang berawal dari sekadar perkenalan perlahan tumbuh menjadi sesuatu yang berarti. Dari kenangan masa sekolah hingga obrolan yang berlangsung berjam-jam, mereka mulai memahami bahwa cinta tidak hanya ditemukan dalam sikap yang besar, tetapi juga dalam momen-momen kecil yang dijalani bersama. Tahun demi tahun berlalu, dan kisah mereka terus bertumbuh melampaui dinding sekolah mereka.
+        </p>
+      </div>
+    </div>
+
+    <!-- BARIS BAWAH: DUA FOTO BERDAMPINGAN (FROM THIS. / TO THIS.) -->
+    <div class="chapter-photo-grid">
+      <figure class="chapter-photo-card">
+        <div class="chapter-photo-box">
+          <img
+            src="Img/3.jpg"
+            alt="Wedding moment"
+          >
+        </div>
+      </figure>
+
+      <figure class="chapter-photo-card">
+        <div class="chapter-photo-box">
+          <img
+            src="Img/121.jpg"
+            alt="Wedding portrait"
+          >
+        </div>
+      </figure>
+    </div>
+
+  </div>
+</section>
+<!-- ========================================
+     SECTION 1: GROOM (NAMA DI KANAN)
+======================================== -->
+<section class="couple-editorial-section groom-section section-wrap" id="groom">
+  <div class="editorial-spread">
+
+    <figure class="spread-photo-top">
+      <img
+        src="Img/cowok.jpg"
+        alt="Foto utama mempelai pria"
+      >
+    </figure>
+
+    <div class="spread-lower-row">
+      <figure class="spread-photo-framed">
+        <img
+          src="Img/cowok2.JPG"
+          alt="Potret mempelai pria"
+        >
+      </figure>
+
+      <div class="spread-side-info">
+        <span class="spread-top-label">Mempelai Pria</span>
+        <h2 class="spread-name">
+          <i>I Komang Ega</i><br>
+          Adinata
+        </h2>
+        <p class="spread-parents">
+          Putra dari Bapak I Nengah Kaji &amp; Ibu Ni Ketut Dani 
+        </p>
+
+        <a
+          href="https://instagram.com/ega.adnt"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="spread-ig-link"
+          aria-label="@ega.adnt"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.5" cy="6.5" r="1.1" class="ig-dot"></circle>
+          </svg>
+          <span>@ega.adnt</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========================================
+     SECTION 2: BRIDE (NAMA DI KIRI)
+======================================== -->
+<section class="couple-editorial-section bride-section section-wrap" id="bride">
+  <div class="editorial-spread spread-reverse">
+
+    <figure class="spread-photo-top">
+      <img
+        src="Img/cewek.jpg"
+        alt="Foto utama mempelai wanita"
+      >
+    </figure>
+
+    <div class="spread-lower-row spread-lower-reverse">
+      <div class="spread-side-info">
+        <span class="spread-top-label">Mempelai Wanita</span>
+        <h2 class="spread-name">
+          <i>Luh Putu Linda</i><br>
+          Ariyanti
+        </h2>
+        <p class="spread-parents">
+          Putri dari Bapak I Nyoman Artadana &amp; Ibu Ni Nyoman Rusningsih
+        </p>
+
+        <a
+          href="https://instagram.com/aiiynp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="spread-ig-link"
+          aria-label="Instagram Mempelai Wanita"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.5" cy="6.5" r="1.1" class="ig-dot"></circle>
+          </svg>
+          <span>@aiiynp</span>
+        </a>
+      </div>
+
+      <figure class="spread-photo-framed">
+        <img
+          src="Img/cewek2.JPG"
+          alt="Potret mempelai wanita"
+        >
+      </figure>
+    </div>
+
+  </div>
+</section>
+
+    <section class="event-section section-wrap">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h2>The Day<br><em>We Say I Do.</em></h2>
+      <div class="event-date">
+        <span>SATURDAY</span>
+        <strong>12</strong>
+        <span>Desember 2026</span>
+      </div>
+      <div class="event-grid">
+        <article>
+          <h3>Wedding Reception</h3>
+          <p>16.00 — Selesai WITA</p>
+          <p>Lingk/Br. Sedit, Bebalang, Bangli</p>
+        </article>
+      </div>
+      <a class="text-link" href="https://maps.app.goo.gl/G4EwS8FGFgStYhrU6" target="_blank" rel="noreferrer">VIEW LOCATION <span>↗</span></a>
+    </section>
+
+    <section class="countdown-section">
+      <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
+      <div class="countdown" id="countdown" data-date="2026-12-12T16:00:00+08:00">
+        <div><strong id="days">000</strong><span>DAYS</span></div>
+        <div><strong id="hours">00</strong><span>HOURS</span></div>
+        <div><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+    </section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery-section section-wrap" id="gallery">
+
+  <div class="section-heading gallery-heading">
+    <div>
+      <p class="eyebrow">/ OUR MEMORIES</p>
+      <h2>Captured<br><em>Moments.</em></h2>
+    </div>
+    <p class="gallery-description">
+      A collection of little moments that became our favorite memories.
+    </p>
+  </div>
+
+  <div class="gallery-grid">
+
+    <figure class="gallery-item gallery-item-large">
+      <img src="img/5.jpg" alt="Wedding memory 1">
+      <figcaption>THE BEGINNING</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/6.jpg" alt="Wedding memory 2">
+      <figcaption>A LITTLE MOMENT</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/7.jpg" alt="Wedding memory 3">
+      <figcaption>TOGETHER</figcaption>
+    </figure>
+
+    <figure class="gallery-item gallery-item-wide">
+      <img src="img/8.jpg" alt="Wedding memory 4">
+      <figcaption>OUR FAVORITE DAY</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/9.jpg" alt="Wedding memory 5">
+      <figcaption>FOREVER</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/10.jpg" alt="Wedding memory 6">
+      <figcaption>OUR STORY</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/11.jpg" alt="Wedding memory 7">
+      <figcaption>GOLDEN HOUR</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/12.jpg" alt="Wedding memory 8">
+      <figcaption>QUIET LAUGHS</figcaption>
+    </figure>
+
+    <figure class="gallery-item gallery-item-wide">
+      <img src="img/13.jpg" alt="Wedding memory 9">
+      <figcaption>SIDE BY SIDE</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/14.jpg" alt="Wedding memory 10">
+      <figcaption>TIMELESS</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/15.jpg" alt="Wedding memory 11">
+      <figcaption>WARMTH</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/16.jpg" alt="Wedding memory 12">
+      <figcaption>ALWAYS</figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="img/17.jpg" alt="Wedding memory 12">
+      <figcaption>FOREVER</figcaption>
+    </figure>
+
+  </div>
+
+</section>
+
+<!-- VIDEO SECTION (YOUTUBE) -->
+<section class="video-section section-wrap" id="wedding-video">
+  <div class="video-header">
+    <div>
+      <p class="eyebrow">/ OUR FILM</p>
+      <h2>Motion<br><em>&amp; Memories.</em></h2>
+    </div>
+    <p class="video-description">
+      A glimpse of our story in motion, captured in quiet frames and honest laughter.
+    </p>
+  </div>
+
+  <div class="video-frame-wrapper">
+    <div class="video-aspect-box">
+      <iframe
+        src="https://www.youtube.com/embed/VIDEO_ID_YOUTUBE_ANDA?rel=0&modestbranding=1"
+        title="Prewedding Film — Ega &amp; Linda"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <div class="video-caption-bar">
+      <span>PREWEDDING FILM</span>
+      <span>EGA &amp; LINDA — 2026</span>
+    </div>
+  </div>
+</section>
+    
+<section class="gift-section" id="digital-gift">
+  <div class="gift-container">
+    <p class="gift-eyebrow">DIGITAL GIFT</p>
+    <h2 class="gift-title">Kado Digital</h2>
+    <p class="gift-copy">
+      Kehadiran dan doa restu Anda merupakan hadiah terindah bagi kami. Namun, apabila Anda berkeinginan mengirimkan tanda kasih, kado digital dapat disalurkan melalui rekening berikut:
+    </p>
+
+    <div class="gift-card">
+      <div class="gift-bank">BANK BRI</div>
+      <div class="gift-account-row">
+        <span class="gift-account-number" id="briAccountNumber">023301037502505</span>
+        <button type="button" class="gift-copy-btn" onclick="copyAccountNumber('023301037502505', this)">Salin No. Rekening</button>
+      </div>
+      <div class="gift-holder">a.n. I Komang Ega Adinata</div>
+    </div>
+  </div>
+</section>
+
+<!-- RSVP SECTION -->
+<section class="rsvp-section section-wrap" id="rsvp">
+
+  <div class="rsvp-heading">
+    <p class="eyebrow">/ BE OUR GUEST</p>
+    <h2>Your Presence<br><em>Means Everything.</em></h2>
+    <p class="rsvp-note">
+      Merupakan suatu kehormatan bagi kami apabila Anda
+      berkenan hadir dan memberikan doa restu.
+    </p>
+  </div>
+
+  <!-- RSVP FORM -->
+  <div class="rsvp-form-wrapper">
+
+    <div class="form-heading">
+      <span>RSVP FORM</span>
+      <span>PLEASE RESPOND</span>
+    </div>
+
+    <form id="rsvpForm">
+
+      <div class="form-group">
+        <label for="guestName">YOUR NAME</label>
+        <input
+          type="text"
+          id="guestName"
+          placeholder="Masukkan nama lengkap"
+          required
+          maxlength="80"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="attendance">CONFIRMATION</label>
+        <select id="attendance" required>
+          <option value="">Pilih konfirmasi kehadiran</option>
+          <option value="Hadir">Dengan senang hati, saya hadir</option>
+          <option value="Tidak Hadir">Mohon maaf, saya tidak bisa hadir</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="guestCount">NUMBER OF GUESTS</label>
+        <input
+          type="number"
+          id="guestCount"
+          min="1"
+          max="10"
+          step="1"
+          value="1"
+          placeholder="Tulis jumlah tamu (contoh: 2)"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="guestMessage">MESSAGE & WISHES</label>
+        <textarea
+          id="guestMessage"
+          rows="4"
+          placeholder="Tuliskan ucapan dan doa untuk kedua mempelai..."
+          maxlength="500"
+        ></textarea>
+      </div>
+
+      <button type="submit" class="rsvp-button">
+        SUBMIT RSVP ↗
+      </button>
+
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+
+    </form>
+  </div>
+
+  <!-- RSVP GUEST LIST -->
+  <div class="guest-list-wrapper">
+
+    <div class="guest-list-heading">
+      <div>
+        <p class="eyebrow">/ GUEST BOOK</p>
+        <h3>Guest <em>List.</em></h3>
+      </div>
+
+      <div class="guest-counter">
+        <strong id="totalGuests">0</strong>
+        <span>RESPONSES</span>
+      </div>
+    </div>
+
+    <div class="guest-list" id="guestList">
+      <div class="empty-guest">
+        <span>YOUR MESSAGE COULD BE HERE.</span>
+        <p>Belum ada konfirmasi kehadiran.</p>
+      </div>
+    </div>
+
+    <nav class="guest-pagination" id="guestPagination" aria-label="Halaman ucapan tamu"></nav>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     CLOSING VIDEO SECTION
+========================================== -->
+<section class="closing-video-section" id="closing" aria-labelledby="closingHeading">
+
+  <!-- Background Video -->
+  <video class="bg-video" autoplay muted loop playsinline aria-hidden="true">
+    <source src="vid/v2.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Overlay -->
+  <div class="closing-shade" aria-hidden="true"></div>
+
+  <!-- Content -->
+  <div class="closing-video-content">
+
+    <p class="closing-eyebrow">THE BEGINNING OF FOREVER</p>
+
+    <h2 id="closingHeading">Thank You!</h2>
+
+    <p class="closing-couple-name">
+      Ega <i>&amp;</i> Linda
+    </p>
+
+    <div class="closing-divider" aria-hidden="true"></div>
+
+    <p class="closing-message">
+      Your love and support mean everything to us.
+      We can&rsquo;t wait to celebrate this special day
+      with you!
+    </p>
+
+    <!-- Creator Credits -->
+    <div class="creator-credits">
+
+      <p class="made-with">
+        <span>MADE WITH &hearts; BY</span>
+        <a href="https://voluntaz.vercel.app/" target="_blank" rel="noopener noreferrer">
+          VOLUNTAZ DIGITAL
+        </a>
+      </p>
+
+      <nav class="creator-socials" aria-label="Creator links">
+        <a href="https://instagram.com/voluntaz.digital" target="_blank" rel="noopener noreferrer">
+          INSTAGRAM &#8599;
+        </a>
+        <a href="https://tiktok.com/@voluntaz.digital" target="_blank" rel="noopener noreferrer">
+          TIKTOK &#8599;
+        </a>
+        <a href="https://wa.me/6282146068093" target="_blank" rel="noopener noreferrer">
+          CONTACT &#8599;
+        </a>
+      </nav>
+
+    </div>
+
+  </div>
+
+</section>
+
+  </main>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Putar atau jeda musik">♫</button>
+  <audio id="weddingMusic" loop>
+    <source src="msc/m1.MP3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
