@@ -9,6 +9,7 @@
 const loader = document.getElementById("loader");
 const openingScreen = document.getElementById("openingScreen");
 const invitation = document.getElementById("invitation");
+const guestRecipientName = document.getElementById("guestRecipientName");
 
 const openButton = document.getElementById("openInvitationBtn");
 
@@ -61,6 +62,26 @@ window.addEventListener("load", () => {
     }, 1000);
   }, 1700);
 });
+
+
+function initGuestNameFromURL() {
+  if (!guestRecipientName) return;
+
+  const params = new URLSearchParams(window.location.search);
+  const rawTo = params.get("to");
+  if (!rawTo) return;
+
+  // Bersihkan spasi berlebih & karakter kontrol, sambil mendukung format + maupun spasi
+  const cleanedName = rawTo
+    .replace(/\+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, 80);
+
+  if (cleanedName) {
+    guestRecipientName.textContent = cleanedName;
+  }
+}
 
 /* ==========================================
 4. OPEN INVITATION
@@ -655,6 +676,7 @@ function initGalleryLightbox() {
 /* ==========================================
    14. INITIALIZE ALL
 ========================================== */
+initGuestNameFromURL();
 renderGuestList();
 loadRSVPFromSheet();
 initScrollAnimations();
